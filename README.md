@@ -45,7 +45,7 @@ const newPet = await createPet({ name: "Pochi", species: "dog" });
 
 ## 購入
 
-[Gumroadで購入 (リンク準備中)](GUMROAD_URL_HERE)
+📦 **購入はこちら:** https://meteor01.gumroad.com/l/erogi
 
 ## ライセンス
 
